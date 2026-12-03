@@ -1,0 +1,28 @@
+{
+    "categorias": [
+        {
+            "nombre": "Lideres",
+            "lideres": [
+                {
+                    "id": "lider-BTS-1",
+                    "nombre": "CamiSAL",
+                    "descripcion": "Hola! Soy Cami, amo el Kpop y organizar actividades. Cuenta conmigo para culquier cosa.",
+                    "fanclubs": [
+                        {
+
+                        }
+                    ],
+                    "galeria": [
+
+                    ]
+                }
+            ]
+        },
+        {
+            "nombre": "Miembros",
+            "miembros": [
+
+            ]
+        }
+    ]
+}

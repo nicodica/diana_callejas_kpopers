@@ -1,11 +1,22 @@
 {
-    "categorias": [
+    "fanclubs": [
         {
-            "id": "army-bolivia-1",
+            "id": "bts-1",
             "nombre": "A.R.M.Y. 방탄소년단 BOLIVIA",
-            "estado": "Abandonar Grupo",
-            "descripción": "Fans dedicadas al grupo BTS. Nos encanta realizar juntadas entre todas y compartir nuestro amor por los chicos del grupo. Son bienvenidos todos, solo sé respuestuoso."
+            "estado": "",
+            "descripcion": "Fans dedicadas al grupo BTS. Nos encanta realizar juntadas entre todas y compartir nuestro amor por los chicos del grupo. Son bienvenidos todos, solo sé respuestuoso.",
+            "lideres": [
+
+            ],
+            "miembros": [
+
+            ],
+            "eventos": [
+
+            ],
+            "galeria": [
+
+            ]
             }
-        }
-    ]
-}
+        ]
+    }

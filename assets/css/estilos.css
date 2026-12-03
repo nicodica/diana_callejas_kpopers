@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Niramit:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Savate:ital,wght@0,200..900;1,200..900&display=swap');
+
+/*VARIABLES*/
+:root {
+    /*Colores*/
+    --moradoOscuro: #311337;
+    --amarilloBlanco: #FFF8E9;
+    --rosaIntermedio: #E64485;
+    --rosaBlanco: #FFEDF4;
+    --rosaSemiclaro: #FF81B3;
+    --rosaClaro: #FFB7D4;
+    --amarilloGris: #D0C389;
+    --moradoGris: #92589D;
+    
+    /*Tipografía*/
+    --title: "Savate";
+    --paragraph: "Niramit";
+    /*Tamaños*/
+    --T10: 86px;
+    --T9: 72px;
+    --T8: 60px;
+    --T7: 50px;
+    --TL: 41px;
+    --TM: 35px;
+    --TS: 29px;
+    --pXL: 35px;
+    --p3: 24px;
+    --pM: 20px;
+    --pS: 17px;
+    /*Pesos*/
+    --bold: 700;
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: var(--title);
+    color: var(--moradoOscuro);
+}
+
+body {
+    height: dvh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.homepage {
+    background: center no-repeat url(../../images/pCamacho-tarde-5-ROSADO.jpg);
+}
+
+header {
+    display: flex;
+    width: dvw;
+    padding: 16px 40px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--rosaIntermedio);
+    font-family: var(--title);
+    font-size: var(--TM);
+    color: var(--amarilloBlanco);
+}
+
+.fondo-pantalla {
+    height: dvh;
+}
+
+.fondo-titulo-homepage {
+    text-align: center;
+    align-self: stretch;
+}
+
+.titulo-homepage {
+    font-family: var(--title);
+    font-size: var(--T10);
+    font-weight: var(--bold);
+    color: var(--moradoOscuro);
+}
+
+.desc-homepage {
+    font-family: var(--paragraph);
+    font-size: var(--pXL);
+    color: var(--amarilloBlanco);
+}
+
+.secciones-principales {
+    display: flex;
+    padding: 0 48px;
+    justify-content: space-between;
+}
+
+.boton-homepage {
+    padding: 24px 80px;
+    background-color: var(--amarilloBlanco);
+    border-radius: 8px 8px 0 0;
+    font-size: var(--TM);
+}
