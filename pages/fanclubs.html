@@ -4,16 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fanclubs</title>
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+    <link rel="stylesheet" href="../assets/css/estilos.css">
+    <script src="../data/fanclubs.json" defer></script>
 </head>
 <body>
-    <header>
-        
-    </header>
-    <section>
-        <h1>Fanclubs</h1>
+    <header class="header-claro">
+        <a href="../index.html">
+            <h4>K-Fan Bolivia</h4>
+        </a>
         <div>
-            <img src="" alt="filter-icon">
+            <box-icon name="search"></box-icon>
+            <a href="../index.html">
+                <box-icon name="x"></box-icon>
+            </a>
         </div>
-    </section>
+    </header>
+    <main class = "main-fanclubs">
+        <nav>
+            <ol class="breadcrumb">
+                <li><a href="../index.html">Inicio</a></li>
+                <li> <box-icon name="chevron-right"></box-icon> </li>
+                <li>Fanclubs</li>
+            </ol>
+        </nav>
+        <section>
+            <h1>Fanclubs</h1>
+            <div class="seccion-filtro">
+                <a href="filtros.html">
+                    <box-icon name="filter"></box-icon>
+                </a>
+            </div>
+        </section>
+        <section class="lista-fanclubs">
+        </section>
+    </main>
 </body>
 </html>
