@@ -5,13 +5,58 @@
             "nombre": "Serendipity in the Shadows",
             "fanclub-id": "bts-1",
             "descripcion": "¡Army, prepárate para una tarde mágica e inolvidable! Nos unimos como una familia para celebrar el cumpleaños de nuestro querido Park Jimin.",
-            "fecha": "",
-            "lugar": "",
-            "precio": "",
-            "actividades": [
-
-        ],
-        "galeria": [
+            "fecha": "31/10/2026",
+            "hora": "14:00",
+            "lugar": "Centro Cultural Munay",
+            "precio": [ {
+                "precio-1": {
+                    "nombreCategoria": "Pre-venta",
+                    "costoBs": 28,
+                    "especificación": "Incluye recuerdos y material edición limitada"
+                },
+                "precio-2": {
+                    "nombreCategoria": "Entrada General",
+                    "costoBS": 20,
+                    "especificación": ""
+                }
+            }],
+            "actividades": [ {
+                "act-1": [
+                    {
+                        "nombre": "Pintado de alcancías",
+                        "hora": "14:00",
+                        "duracion": "1 hora",
+                        "descripcion": "Proporcionaremos el material para todas laas participantes"
+                    }
+                ],
+                "act-2": [
+                    {
+                        "nombre": "Sorteo de dulces",
+                        "hora": "15:00",
+                        "duracion": "30 minutos",
+                        "descripcion": "Sorteo de premios dulces entre todaslas participantes, lleva tu calabaza para guardarlos!"
+                    }
+                ],
+                "act-3": [
+                    {
+                        "nombre": "Desfile de disfraces",
+                        "hora": "15:30",
+                        "duracion": "1 hora",
+                        "descripcion": "Sal al escenario y muestra a todos tu disfraz. Avísanos temprano si deseas una pieza musical en tu presentación"
+                    }
+                ]
+            }
+            ],
+            "momentos": [ {
+                "momento-1": {
+                    "id": "serendipity-in-the-shadows-m1",
+                    "autor-id": "",
+                    "titulo": "",
+                    "descripcion":"",
+                    "fecha":"",
+                    "hora":""
+                }
+        }
 
         ]
         }

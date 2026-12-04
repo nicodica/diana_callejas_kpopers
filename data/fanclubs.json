@@ -1,22 +1,74 @@
 {
-    "fanclubs": [
-        {
-            "id": "bts-1",
-            "nombre": "A.R.M.Y. 방탄소년단 BOLIVIA",
-            "estado": "",
-            "descripcion": "Fans dedicadas al grupo BTS. Nos encanta realizar juntadas entre todas y compartir nuestro amor por los chicos del grupo. Son bienvenidos todos, solo sé respuestuoso.",
-            "lideres": [
+    "categorías" : [ {
+        "ubicacion" : "La Paz",
+        "subcategorias": [{
+            "grupo": "BTS",
+            "fanclubs": {
+                "id": "bts-1",
+                "grupo-id": "BTS",
+                "nombre": "A.R.M.Y. 방탄소년단 BOLIVIA",
+                "descripcion": "Fans dedicadas al grupo BTS. Nos encanta realizar juntadas entre todas y compartir nuestro amor por los chicos del grupo. Son bienvenidos todos, solo sé respuestuoso.",
+                "lideres": [
+                    {
+                        "liderID": "camiSAL"
+                    },
+                    {
+                        "liderID": "satomiiQuino"
+                    },
+                    {
+                        "liderID": "EsAdriiAca"
+                    },
+                    {
+                        "liderID": "Juan_Jose_"
+                    }
+                ],
+                "numeroMiembros" : 10,
+                "miembros": [ {
+                    "miembroID" : "LisaaaM"                    
+                },
+                {
+                    "miembroID" : "MiriamOMe"
+                },
+                {
+                    "miembroID" : "Sensory Issue"
+                },
+                {
+                    "miembroID" : "SalamiTres"
+                },
+                {
+                    "miembroID" : "MoaMoa_Cindy"
+                },
+                {
+                    "miembroID" : "SunshineSIM"
+                },
+                {
+                    "miembroID" : "CeliaFernanda_88"
+                },
+                {
+                    "miembroID" : "Cinya"
+                },
+                {
+                    "miembroID" : "PriscilaPress"
+                },
+                {
+                    "miembroID" : "SandyTres_3"
+                }
 
-            ],
-            "miembros": [
-
-            ],
-            "eventos": [
-
-            ],
-            "galeria": [
-
-            ]
+                ],
+                "eventos": [{
+                    "eventoID" : "serendipity-in-the-shadows"
+                },
+                {
+                    "eventoID" : "big-girls-dont-cry"
+                },
+                {
+                    "eventoID" : "happy-birthday-jake"
+                }
+                ]
             }
+        }
         ]
+            
     }
+    ]
+}

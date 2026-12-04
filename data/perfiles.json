@@ -1,28 +1,21 @@
 {
     "categorias": [
         {
-            "nombre": "Lideres",
-            "lideres": [
+            "id": "CamiSAL",
+            "nombre": "CamiSAL",
+            "descripcion": "Hola! Soy Cami, amo el Kpop y organizar actividades. Cuenta conmigo para culquier cosa.",
+            "fanclubs":[
                 {
-                    "id": "lider-BTS-1",
-                    "nombre": "CamiSAL",
-                    "descripcion": "Hola! Soy Cami, amo el Kpop y organizar actividades. Cuenta conmigo para culquier cosa.",
-                    "fanclubs": [
-                        {
-
-                        }
-                    ],
-                    "galeria": [
-
-                    ]
+                    "fanclubID": "bts-1",
+                    "rol" : "lider"
+                },
+                {
+                    "fanclubID": "txt-1",
+                    "rol" : "miembro"
                 }
             ]
         },
         {
-            "nombre": "Miembros",
-            "miembros": [
-
-            ]
         }
     ]
 }

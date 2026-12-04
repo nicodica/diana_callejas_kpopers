@@ -1,0 +1,31 @@
+{
+    "categorias" : [ {
+        "fanclubID": "bts-1",
+        "subcategorias" : [ {
+            "eventoID" : "serendipity-in-the-shadows",
+            "momentos": [{
+                "id": "inicio-actividad",
+                "autor-id": "camiSAL",
+                "titulo": "Inicio de la actvidad",
+                "imgID": "inicio-serendipity-in-the-shadows",
+                "descripcion":"Decoramos el espacio antes de la actividad con glob bos y banderines. (^_^!)",
+                "fecha":"2026-10-31",
+                "hora": "14:00"
+            },
+            {
+                "id": "pintado-alcancias",
+                "autor-id": "camiSAL",
+                "titulo": "Pintando alcanciías",
+                "imgID": "",
+                "descripcion":"Las primeras chicas que llegaron ya van pintando sus alcancías :3",
+                "fecha":"2026-10-31",
+                "hora": "14:00"
+            }
+        ]
+        }
+        ]
+    },{
+        "fanclubID" : "bts-2"
+    }
+    ]
+}
